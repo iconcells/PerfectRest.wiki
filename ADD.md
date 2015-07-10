@@ -22,7 +22,7 @@ A simple design to let user to set the sleeping and alarm clock in few easy step
 
 The MVP will include the following functionality:
 
-1. Select sleeping sound and picture (user will select a sound from a sound list) they like.  This sound will play continuously based on the duration of user preference.
+1. Select sleeping sound and picture (user will select a sound from a sound list) they like.  This sound will play continuously based on the duration on user preference.
 
 2. Select the duration of the sleep: A recommended duration of sound will show on the screen.  User will be able to adjust up and down to setup the time for the alarm to kick off.
 
